@@ -42,10 +42,12 @@ Rumah sakit, pemadam kebakaran, pos SAR, BPBD, hingga lapisan bahaya bencana —
 ## 🖼️ Tangkapan Layar Komponen Utama
 
 ### Beranda (`index.php`)
-![Beranda JogjaRescue](assets/screenshot/beranda.png)
+<img width="1899" height="948" alt="beranda" src="https://github.com/user-attachments/assets/db07f680-3165-4a9b-a3ba-f5193a46b485" />
 
 ### Peta Interaktif (`peta.php`)
-![Peta Interaktif JogjaRescue](assets/screenshot/peta.png)
+<img width="1892" height="946" alt="peta" src="https://github.com/user-attachments/assets/effcc670-f90b-48b5-94e8-8abf5bccb679" />
+
 
 ### Tabel & Manajemen Data (`tabel.php`)
-![Tabel Data JogjaRescue](assets/screenshot/tabel.png)
+<img width="1896" height="948" alt="tabel" src="https://github.com/user-attachments/assets/c0d157f5-499b-4423-b62c-1aa7fd9326ff" />
+
