@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Input Fasilitas | JogjaRescue</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+</head>
+<body class="bg-light">
+<div class="container py-4" style="max-width: 720px;">
+    <h2 class="mb-3">Form Input Fasilitas</h2>
+
+    <form action="input.php" method="post" onsubmit="return validateForm()" class="card card-body">
+        <div class="row g-2 mb-2">
+            <div class="col-md-4">
+                <label class="form-label">Object ID</label>
+                <input type="text" id="objectid" name="objectid" class="form-control" placeholder="otomatis jika kosong">
+            </div>
+            <div class="col-md-8">
+                <label class="form-label">Nama Fasilitas</label>
+                <input type="text" id="nama_fasilitas" name="nama_fasilitas" class="form-control" required>
+            </div>
+        </div>
+        <div class="row g-2 mb-2">
+            <div class="col-md-6">
+                <label class="form-label">ID Kategori</label>
+                <input type="number" id="id_kategori" name="id_kategori" class="form-control" value="1" required>
+            </div>
+            <div class="col-md-6">
+                <label class="form-label">Tipe Fasilitas</label>
+                <input type="text" id="tipe_fasilitas" name="tipe_fasilitas" class="form-control">
+            </div>
+        </div>
+        <div class="mb-2">
+            <label class="form-label">Alamat</label>
+            <input type="text" id="alamat" name="alamat" class="form-control">
+        </div>
+        <div class="row g-2 mb-2">
+            <div class="col-md-6">
+                <label class="form-label">Kabupaten/Kota</label>
+                <input type="text" id="kabupaten_kota" name="kabupaten_kota" class="form-control">
+            </div>
+            <div class="col-md-6">
+                <label class="form-label">Kecamatan</label>
+                <input type="text" id="kecamatan" name="kecamatan" class="form-control">
+            </div>
+        </div>
+        <div class="row g-2 mb-2">
+            <div class="col-md-4">
+                <label class="form-label">Kode Pos</label>
+                <input type="text" id="kode_pos" name="kode_pos" class="form-control">
+            </div>
+            <div class="col-md-4">
+                <label class="form-label">Telepon</label>
+                <input type="text" id="telepon" name="telepon" class="form-control">
+            </div>
+            <div class="col-md-4">
+                <label class="form-label">Email</label>
+                <input type="text" id="email" name="email" class="form-control">
+            </div>
+        </div>
+        <div class="row g-2 mb-3">
+            <div class="col-md-6">
+                <label class="form-label">Longitude (x)</label>
+                <input type="text" id="x" name="x" class="form-control" required>
+            </div>
+            <div class="col-md-6">
+                <label class="form-label">Latitude (y)</label>
+                <input type="text" id="y" name="y" class="form-control" required>
+            </div>
+        </div>
+
+        <div class="d-flex gap-2">
+            <button type="submit" class="btn btn-dark">Submit</button>
+            <a href="../tabel.php" class="btn btn-outline-secondary">Kembali</a>
+        </div>
+    </form>
+
+    <p id="informasi" class="text-danger mt-2"></p>
+</div>
+
+<script>
+function validateForm() {
+    const nama = document.getElementById('nama_fasilitas').value.trim();
+    const x = Number(document.getElementById('x').value);
+    const y = Number(document.getElementById('y').value);
+    const info = document.getElementById('informasi');
+
+    if (!nama) {
+        info.textContent = 'Nama fasilitas wajib diisi.';
+        return false;
+    }
+    if (Number.isNaN(x) || Number.isNaN(y)) {
+        info.textContent = 'Longitude (x) dan Latitude (y) harus angka.';
+        return false;
+    }
+    info.textContent = '';
+    return true;
+}
+</script>
+</body>
+</html>

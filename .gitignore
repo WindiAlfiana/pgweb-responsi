@@ -1,0 +1,6 @@
+config.php
+data/*.json
+data/*.shp
+data/*.dbf
+data/*.shx
+data/*.tif

@@ -1,0 +1,10 @@
+[out:json][timeout:180];
+area["ISO3166-2"="ID-YO"]["boundary"="administrative"]->.diy;
+(
+ nwr["amenity"="hospital"](area.diy);
+ nwr["healthcare"="hospital"](area.diy);
+ nwr["amenity"="fire_station"](area.diy);
+ nwr["emergency"="rescue_station"](area.diy);
+ nwr["name"~"Basarnas|Kantor SAR|Pos SAR|BPBD|Badan Penanggulangan Bencana Daerah",i](area.diy);
+);
+out center;
