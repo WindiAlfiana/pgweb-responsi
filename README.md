@@ -35,7 +35,7 @@ Rumah sakit, pemadam kebakaran, pos SAR, BPBD, hingga lapisan bahaya bencana —
 ## 🗂️ Sumber Data
 
 - **Fasilitas tanggap darurat:** OpenStreetMap (ekstraksi melalui Overpass Turbo ke `data/fasilitas.json`, lalu diimpor ke MySQL)
-- **Batas administrasi:** Badan Informasi Geospasial (BIG) / Geoportal DIY
+- **Batas administrasi:** Ina-Geoportal
 - **Kawasan bahaya bencana:** InaRISK BNPB (banjir, longsor, dan layer kebencanaan terkait)
 - **Validasi kontak:** Situs resmi instansi terkait *(atribut kontak merupakan data dataset dan belum diverifikasi secara langsung)*
 
