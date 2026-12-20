@@ -416,7 +416,7 @@
               Data bahaya banjir, gempa bumi, letusan gunung api, longsor, dan tsunami:
               <a href="https://inarisk.bnpb.go.id/portal/Unduh" target="_blank" rel="noopener noreferrer">InaRISK BNPB</a>.
             </li>
-            <li>Batas wilayah administrasi DIY.</li>
+            <li>Batas wilayah administrasi DIY: Ina-Geoportal.</li>
             <li>Peta dasar: OpenStreetMap.</li>
             <li>Penyimpanan database: MySQL.</li>
             <li>Publikasi data spasial: GeoServer.</li>
